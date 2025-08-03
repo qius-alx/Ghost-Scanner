@@ -1,0 +1,14 @@
+# Ignorar archivos generados
+*.nmap
+*.gnmap
+*.xml
+__pycache__/
+*.pyc
+
+# Ignorar entornos virtuales
+venv/
+env/
+
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db

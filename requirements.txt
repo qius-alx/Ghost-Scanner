@@ -1,0 +1,9 @@
+# Dependencias para compatibilidad en Linux y Windows
+
+# Nota: Nmap debe instalarse manualmente según el sistema operativo
+
+# Linux: sudo apt-get install nmap
+
+# Windows: Descargar e instalar desde https://nmap.org/download.html
+
+# ipaddress pathlib
